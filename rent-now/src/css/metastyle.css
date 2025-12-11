@@ -1,0 +1,615 @@
+.faq-display {
+    width: 80%;
+    margin: 20px auto 50px auto;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.faq-page-title {
+    width: 45%;
+    margin: 50px auto;
+}
+
+.faq-page-title h2 {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #ff6a00;
+
+}
+
+.faq-page-title p {
+    margin: 24px auto;
+    font-size: 20px;
+    letter-spacing: .5px;
+    text-align: justify;
+}
+
+.faq-banner {
+    width: 45%;
+    margin: auto;
+
+}
+
+.faq-banner img {
+    width: 100%;
+    border-radius: 5px;
+
+}
+
+.faqs-container {
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px 50px 10px 20px;
+    background-color: rgb(243, 243, 243);
+}
+
+.faq-question,
+.faq-answer {
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.faq-question {
+    height: 50px;
+}
+
+.active-index {
+    padding: 0px 5px;
+    border: 2px solid rgb(242, 212, 193);
+}
+
+.faq-answer {
+    padding: 2px;
+    width: 100%;
+}
+
+.my-50 {
+    margin: 30px auto;
+}
+
+/* Add FAQ styling  */
+
+.add-faq-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.add-new-faq {
+    width: 800px;
+    /* height:70vh; */
+    background-color: rgb(255, 255, 255);
+    /* margin: 50px auto; */
+    border-radius: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.faq-form-heading {
+    background: #5c5a5a;
+    background: linear-gradient(90deg, rgb(113, 113, 113) 0%, rgb(52, 53, 52) 0%, rgb(49, 49, 48) 100%);
+    height: 60px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: center;
+    border-radius: 10px 10px 0px 0px;
+
+}
+
+.back-to-home {
+    position: absolute;
+    left: 30px;
+    padding: 5px 20px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+}
+
+.back-to-home a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+
+.faq-form-heading h2 {
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+
+.add-faq {
+    margin: 50px auto;
+    width: 90%;
+
+}
+
+.m-10 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.message-green {
+    font-weight: 500;
+    color: green;
+}
+
+.message-red {
+    font-weight: 500;
+    color: red;
+}
+
+.input textarea {
+    box-shadow: rgba(67, 71, 85, 0.27) 0px 0px 0.25em, rgba(90, 125, 188, 0.05) 0px 0.25em 1em;
+    border: none;
+    outline: none;
+    border-radius: 2px;
+}
+
+.input textarea,
+.input textarea::placeholder {
+    text-indent: 5px;
+}
+
+.faq-submit {
+    border: none;
+    padding: 5px 25px;
+    outline: none;
+    background-color: rgb(255, 106, 0);
+    border-radius: 10px;
+    color: white;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 30px auto;
+    cursor: pointer;
+}
+
+/* star rating element styling */
+
+.star-rating {
+    width: fit-content;
+    display: flex;
+    gap: 5px;
+    font-size: 24px;
+    padding: 5px 0px;
+
+}
+
+.review-box {
+    margin: 20px auto;
+}
+
+.rating-and-comment {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 80%;
+
+}
+
+.star-icon {
+    color: rgb(255, 166, 2);
+}
+
+.comment-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.review-form {
+    width: 50%;
+}
+
+.comment-submit-message {
+    margin: 10px auto;
+}
+
+.submit-review {
+    margin: 20px auto;
+    border: none;
+    padding: 3px 10px;
+    outline: none;
+    background-color: rgb(255, 106, 0);
+    border-radius: 5px;
+    color: white;
+    letter-spacing: 1px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.review-section {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.success-animation {
+    width: 30%;
+    height: 50vh;
+    margin: auto;
+}
+
+.success-animation img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    /* box-shadow: none; */
+
+}
+
+.success-payment-message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.success-payment-message h2 {
+    color: green;
+}
+
+.success-payment-message p {
+    color: rgb(4, 176, 4);
+    width: 70%;
+    margin: auto;
+    text-align: center;
+}
+
+.success-payment-message .back-to-home {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    margin: 20px auto;
+    background-color: green;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 7px 20px;
+    cursor: pointer;
+}
+
+
+/* CSS STYLING FOR NOTIFICATION  */
+
+.notifications-table-container {
+    width: 98vw;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #fff;
+    height: 90vh;
+    border-radius: 12px;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+}
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.notifications-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.notifications-subtext {
+    font-size: 14px;
+    color: #888;
+    margin-top: 0.25rem;
+}
+
+.notifications-actions button {
+    background-color: #f2f2f2;
+    border: none;
+    padding: 6px 14px;
+    margin-left: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+}
+
+.notifications-actions .active-filter {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.notifications-actions .mark-read-btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.notifications-actions button:hover {
+    opacity: 0.9;
+}
+
+.notifications-table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+    /* border:none; */
+}
+
+.notifications-table {
+    width: 100%;
+    border-collapse: separate;
+    outline: none;
+    border: none;
+}
+
+.notifications-table th,
+.notifications-table td {
+    padding: 10px 10px;
+    text-align: left;
+    font-size: 15px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-collapse: collapse;
+    text-indent: 0px;
+}
+
+
+/* Remove borders and style rows like cards */
+.notifications-table tbody tr {
+    background: white;
+    /* border-radius: 12px; */
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+}
+
+/* Round corners */
+.notifications-table tbody tr td:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+    width: 70px;
+}
+
+.notifications-table tbody tr td:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+/* Header */
+.notifications-table thead th {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Mark as read button */
+.mark-single-btn {
+    background-color: #f2f2f2;
+    margin: 0px;
+    border: none;
+    color: #000;
+    padding: 3px 10px;
+    font-size: 13px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.mark-single-btn:hover {
+    background-color: #00e007;
+}
+
+.new-notification {
+    color: blue;
+    padding: 2px 20px;
+    border: none;
+    outline: none;
+    margin: 0px;
+}
+
+.notification-count {
+    height: 25px;
+    width: 25px;
+    background-color: rgb(193, 193, 247);
+    border-radius: 50%;
+    position: absolute;
+    left: 150px;
+    top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+
+}
+
+@media only screen and (max-width:1300px) {
+    .faq-page-title h2 {
+        font-size: 3rem;
+    }
+}
+
+@media only screen and (max-width:1100px) {
+    .faq-page-title h2 {
+        font-size: 2rem;
+    }
+
+    .faq-page-title p {
+        font-size: 1.2rem;
+    }
+
+    .review-form {
+        width: 70%;
+    }
+
+    .rating-and-comment {
+        width: 100%;
+        /* height: 50vh; */
+    }
+
+    .success-animation {
+        width: 50%;
+    }
+
+
+    .notifications-table td,
+    .notifications-table th {
+        font-size: 14px;
+    }
+
+    .notifications-table tbody tr td:nth-child(4) {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (max-width:850px) {
+    .add-new-faq {
+        width: 95%;
+    }
+
+    .review-section {
+        width: 95%;
+    }
+
+    .review-form {
+        width: 98%;
+    }
+
+    .success-animation {
+        width: 49%;
+        height: 45vh;
+    }
+
+    .notifications-header {
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+
+    .mark-single-btn {
+        width: 100px;
+    }
+
+
+}
+
+@media only screen and (max-width:750px) {
+
+    .faq-display {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .faq-page-title,
+    .faq-banner {
+        width: 95%;
+    }
+
+    .faq-page-title h2 {
+        font-size: 2rem;
+    }
+
+    .faq-page-title p {
+        font-size: 1rem;
+    }
+
+    .faqs-container {
+        width: 95%;
+        padding: 0px;
+    }
+
+    .faq-question,
+    .faq-answer {
+        width: 100%;
+        padding: 0px 10px;
+    }
+
+    /* add new faq page  */
+    .add-faq-page {
+        align-items: start;
+    }
+
+    .add-new-faq {
+        width: 100%;
+        height: 100%;
+    }
+
+    .faq-form-heading {
+        border-radius: 0px;
+    }
+}
+
+@media only screen and (max-width:550px) {
+
+    .notifications-actions button {
+        font-size: 11px;
+    }
+
+    .notifications-table td,
+    .notifications-table th {
+        font-size: 12px;
+    }
+
+    .notifications-table-wrapper {
+        width: 100%;
+    }
+
+    .notifications-table td:nth-child(2) {
+        min-width: 200px;
+    }
+
+    .notifications-table td:nth-child(4) {
+        min-width: 150px;
+    }
+
+    .notifications-actions {
+        justify-content: center;
+    }
+
+    .notifications-table td:nth-child(5) {
+        position: sticky;
+        right: 0px;
+        padding: 0px;
+    }
+}
+
+@media only screen and (max-width:450px) {
+    .rating-and-comment {
+        margin-bottom: 20px;
+    }
+
+    .success-animation {
+        width: 80%;
+        margin: 50px auto;
+        height: auto;
+    }
+
+
+}
+
+/* link css */
+
+.faq-bottom-link {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 50px;
+}
+
+.complaint-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007bff;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.complaint-link:hover {
+  color: #0056b3;
+}

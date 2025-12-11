@@ -1,0 +1,324 @@
+.filter-by-city {
+    width: 100%;
+}
+
+.filter-by-city-container {
+    width: 100%;
+    height: 82vh;
+    background-color: rgb(245, 245, 245);
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.filter-options form {
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.city-filter .filter-heading {
+    margin: 20px auto;
+    position: relative;
+}
+
+.city-filter {
+    width: 20%;
+    height: 100%;
+    padding: 5px 1%;
+    background-color: white;
+    position: relative;
+    /* Ensure close-filter is positioned correctly */
+    z-index: 10;
+    transition: all 1s ease-in-out;
+}
+
+.filter-by-city-content {
+    width: 79%;
+    background-color: white;
+    height: 100%;
+    overflow: auto;
+}
+
+.filter-options .input {
+    width: 97%;
+    margin: auto;
+}
+
+.price-filter {
+    display: flex;
+    justify-content: space-between;
+}
+
+.price-filter .input {
+    width: 45%;
+}
+
+.apply-filter {
+    margin:20px auto 0px;
+    width: 97%;
+    padding: 7px 0px;
+    border: none;
+    background-color: rgb(255, 72, 0);
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+}
+
+.clear-filter{
+    margin:auto;
+    padding:7px 0px;
+    border:none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor:pointer;
+    width:97%;
+}
+
+.filter-heading {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.pg-search-container form {
+    display: flex;
+    justify-content: end;
+    margin: 20px;
+}
+
+.pg-search-container {
+    position: relative;
+    top: 5px;
+}
+
+.filter-option-icon {
+    position: absolute;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: orangered;
+    cursor: pointer;
+    display: none;
+}
+
+.city-search-input input {
+    width: 250px;
+}
+
+.city-search-input .search-button {
+    padding: 0px 25px;
+    background-color: rgb(214, 211, 210);
+    border-radius: 0px 5px 5px 0px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    color: black;
+}
+
+.city-search-input input,
+.city-search-input .search-button {
+    height: 35px;
+    border: none;
+    outline: none;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+
+.city-search-input input::placeholder {
+    text-indent: 10px;
+}
+
+.city-search-input input {
+    text-indent: 10px;
+}
+
+.filtered-pg-list {
+    display: flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    row-gap: 50px;
+}
+
+/* styling for pg details  */
+
+.pg-details {
+    width: 100%;
+}
+
+.pg-card-details {
+    width: 90%;
+    height: 350px;
+    border: 1px solid rgb(224, 223, 223);
+    display: flex;
+    padding: 20px;
+    gap: 50px;
+    margin: 10px auto;
+}
+
+.pg-thumbnail-details {
+    width: 50%;
+    height: 100%;
+    position: relative;
+}
+
+.pg-details-details {
+    position: relative;
+    letter-spacing: 0.5px;
+    width: 50%;
+    font-size: 1rem;
+}
+
+.pg-thumbnail-details .img {
+    width: 100%;
+    height: 100%;
+}
+
+.pg-thumbnail-details .img img {
+    width: 100%;
+    height: 100%;
+}
+
+.arrow-buttons {
+    position: absolute;
+    top: 50%;
+    transform: translate(0%, -50%);
+    font-size: 25px;
+    color: rgb(91, 91, 91);
+    padding: 20px 5px;
+    background-color: rgba(168, 164, 164, 0.356);
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.previous-button {
+    left: -10px;
+}
+
+.next-button {
+    right: -10px;
+}
+
+/* ✅ Close button always positioned and visible on small screens */
+.close-filter {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 24px;
+    color: orangered;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+
+/* ✅ Media Queries */
+@media only screen and (max-width: 1285px) {
+    .city-filter {
+        width:25%;
+        position: absolute;
+        left: 0;
+        transform: translateX(-110%);
+        opacity: 0;
+        transition: transform 0.6s ease, opacity 0.4s ease;
+    }
+
+    .city-filter.show {
+        /* left: 0px; */
+        transform: translateX(0%);
+        opacity: 1;
+    }
+
+    .close-filter {
+        display: block;
+    }
+
+
+    .filter-by-city-content {
+        width: 99%;
+        margin: auto;
+    }
+
+    .filter-option-icon {
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 850px) {
+    .pg-card-details {
+        flex-direction: column;
+        height: fit-content;
+        width: 95%;
+
+    }
+
+    .city-filter{
+        width:40%;
+    }
+
+    .pg-thumbnail-details {
+        width: 100%;
+        height: 300px;
+    }
+
+    .pg-details-details {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .pg-thumbnail-details {
+        height: 250px;
+    }
+
+    .pg-card-details {
+        padding: 10px;
+    }
+
+    .pg-details-details {
+        font-size: 14px;
+    }
+
+    .city-search-input{
+        width:85%;
+        display: flex;
+        align-items: center;
+    }
+
+    
+    .pg-search-container form{
+        margin:20px auto;
+        width:98%;
+    }
+
+
+
+    .city-search-input input{
+        height:30px;
+    }
+
+    .city-search-input .search-button{
+        padding:0px 15px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .filter-option-icon{
+        left:10px;
+    }
+
+    .pg-card{
+        padding:20px 5px;
+    }
+
+    .city-filter{
+        width:100%;
+    }
+}

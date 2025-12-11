@@ -1,0 +1,94 @@
+.complaints-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.complaints-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.complaints-table th,
+.complaints-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.complaints-table th {
+  background-color: rgb(241, 74, 13);
+  color: white;
+}
+
+.complaints-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.queries-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+/* yami code */
+
+.search-wrapper {
+  position: relative;
+  width: 250px; 
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  color: gray;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 10px 40px 10px 12px; 
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+  cursor: pointer;
+  
+}
+.search-icon{
+  color: blue;
+  
+}
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex; justify-content: center; align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+}
+.view-btn {
+  background-color: rgb(0, 123, 255);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.view-btn:hover {
+  background-color: rgb(0, 105, 217); /* slightly darker on hover */
+}

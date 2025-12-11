@@ -1,0 +1,1172 @@
+.dashboard-navbar {
+    background: #5c5a5a;
+    background: linear-gradient(90deg, rgb(113, 113, 113) 0%, rgb(52, 53, 52) 0%, rgb(49, 49, 48) 100%);
+    display: flex;
+    height: 80px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 2rem;
+}
+
+.dashboard-brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+
+.dashboard-brand .hamburger {
+    font-size: 32px;
+    cursor: pointer;
+    display: none;
+}
+
+.dashboard-user {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard-user-icon {
+    height: 50px;
+    background-color: rgb(249, 249, 249);
+    width: 50px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: rgb(255, 106, 0);
+}
+
+.dashboard-user-name {
+    color: white;
+    font-size: 18px;
+    letter-spacing: .5px;
+}
+
+.dashboard-container {
+    width: 100%;
+    height: 88vh;
+    background-color: rgb(248, 247, 247);
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 10px;
+    margin: 1px auto;
+    overflow: hidden;
+}
+
+.dashboard-menu {
+    width: 20%;
+    height: 88vh;
+    background-color: white;
+    display: flex;
+    z-index: 1;
+    flex-direction: column;
+    box-shadow: rgba(67, 71, 85, 0.27) 0px 0px 0.25em, rgba(90, 125, 188, 0.05) 0px 0.25em 1em;
+}
+
+.dashboard-header {
+    background-color: rgb(255, 106, 0);
+    color: white;
+    border-radius: 5px;
+    height: 35px;
+    width: 90%;
+    font-size: 18px;
+    margin: 20px auto;
+    /* padding:5px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.dashboard-menu-links {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.dashboard-menu-links a {
+    display: flex;
+    gap: 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background-color: rgba(243, 213, 198, 0.116);
+}
+
+.menu-icon-color {
+    color: rgb(255, 106, 0);
+    font-size: 17px;
+}
+
+.notification {
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+
+.notification-icon {
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard-container-content {
+    background-color: rgb(242, 240, 240);
+    width: 80%;
+    overflow: auto;
+}
+
+.dashbaord-statistics-card {
+    width: 300px;
+    min-height: 80px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.dashboard-stats-cards {
+    display: flex;
+    gap: 20px;
+    /* justify-content: space-between; */
+    padding: 10px 20px;
+    background-color: white;
+}
+
+.dsc-heading,
+.dsc-count {
+    text-align: center;
+}
+
+.dsc-heading {
+    /* text-transform: uppercase; */
+    font-size: 18px;
+    letter-spacing: 1px;
+    opacity: .8;
+}
+
+.dsc-count {
+    margin: 5px auto;
+    font-size: 36px;
+}
+
+.dsc-blue {
+    background-color: rgba(214, 214, 214, 0.525);
+    color: rgb(2, 2, 131);
+}
+
+.dsc-green {
+    background-color: rgba(227, 230, 227, 0.452);
+    color: rgb(1, 55, 1);
+}
+
+.dsc-yellow {
+    background-color: rgba(226, 226, 225, 0.466);
+    color: rgb(64, 64, 0);
+}
+
+.admin-pg-functionality {
+    min-height: 100px;
+    background-color: white;
+    margin-top: 5px;
+    /* padding-top:30px; */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 5%;
+}
+
+.admin-pg-functionality a {
+    text-decoration: none;
+    /* cursor: pointer; */
+}
+
+.f-button {
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    /* color:orangered; */
+}
+
+.icon-green {
+    color: green;
+}
+
+.icon-red {
+    color: red;
+}
+
+.icon-blue {
+    color: rgb(0, 157, 255);
+}
+
+.icon-yellow {
+    color: rgb(147, 147, 1);
+}
+
+.my-pg-details {
+    background-color: white;
+    margin-top: 5px;
+    overflow: auto;
+    ;
+}
+
+
+
+.my-pg-information {
+    width: 90%;
+    background-color: rgba(243, 241, 241, 0.662);
+    margin: 20px auto;
+}
+
+.latest-pg-booking {
+    background-color: white;
+    margin: 5px auto;
+    overflow: auto;
+    /* color:white; */
+}
+
+.latest-pg-booking h3 {
+    width: 90%;
+    margin: 20px auto;
+    color: orangered;
+}
+
+.latest-booking-table {
+    width: 100%;
+    margin: 20px auto;
+    border: none;
+    outline: none;
+    overflow: scroll;
+}
+
+.latest-bookings {
+    white-space: nowrap;
+}
+
+.my-pg-heading {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.my-pg-heading h3 {
+    color: orangered;
+}
+
+.my-pg-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 16px;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #030000;
+}
+
+.my-pg-information p {
+    margin: 0;
+    padding: 8px;
+
+}
+
+
+.latest-booking-table tr,
+.latest-booking-table td,
+.latest-booking-table th {
+    border: none;
+    outline: none;
+    padding: 5px 2px;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+    font-size: 14px;
+}
+
+.latest-bookings {
+    width: 90%;
+    margin: auto;
+}
+
+.booking-history-table {
+    width: 100%;
+    margin: auto;
+}
+
+.booking-history-table tr,
+.booking-history-table td,
+.booking-histotry-table th {
+    border: none;
+    outline: none;
+    padding: 5px 2px;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+    font-size: 14px;
+}
+
+/* pg delete dialogue design  */
+.dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.dialog-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.dialog-buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.confirm-btn {
+    background-color: red;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+.cancel-btn {
+    background-color: #ccc;
+    color: black;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+.booking-history-container,
+.payment-history-container {
+    width: 98vw;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #fff;
+    height: 90vh;
+    border-radius: 12px;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+}
+
+.booking-history-container .latest-bookings,
+.payment-history-container .latest-payment {
+    width: 98%;
+}
+
+.booking-history-header,
+.payment-history-header {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.booking-history-header p,
+.payment-booking-header p {
+    font-size: 14px;
+    color: #888;
+    margin-top: 0.25rem;
+}
+
+.booking-history-table,
+.payment-history-table {
+    width: 100%;
+    padding: 1rem 0rem;
+}
+
+
+/* only payment history css  */
+
+.payment-history-table tr,
+.payment-history-table td,
+.payment-histotry-table th {
+    border: none;
+    outline: none;
+    padding: 5px 2px;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+    font-size: 14px;
+}
+
+
+
+
+
+/* -------------User Dashboard css ---------------- */
+
+.user-dashboard {
+    background-color: #f1f3fc;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.user-navbar {
+    height: 70px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+
+.user-dash-brand {
+    font-size: 28px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.user-and-notification {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.user-notification {
+    position: relative;
+}
+
+.user-notification-count {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    background-color: rgb(93, 151, 243);
+    position: absolute;
+    top: 0px;
+    left: 12px;
+}
+
+.user-dashboard .bell-icon {
+    font-size: 30px;
+    color: rgb(240, 69, 7);
+}
+
+.user-dashboard .dashboard-user-icon {
+    background-color: rgba(241, 205, 191, 0.653);
+}
+
+.user-dashboard .dashboard-user-name {
+    color: black;
+}
+
+.user-dashboard-container {
+    display: flex;
+    gap: 10px;
+    /* height: 100vh; */
+}
+
+.user-dash-main-content {
+    background-color: white;
+    width: 80%;
+    margin: 3px auto;
+    height: 90vh;
+    overflow: auto;
+}
+
+.dashboard-sidebar {
+    width: 20%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 3px 0px;
+
+}
+
+.brand-and-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.user-dashboard .dashboard-header {
+    background-color: #fceee2;
+    color: rgb(1, 1, 15);
+    display: flex;
+    gap: 10px;
+}
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.sidebar-links a {
+    text-decoration: none;
+    color: black;
+    background-color: #f8f9fe;
+    padding: 5px 10px;
+    letter-spacing: .4px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.sidebar-links .logout-btn {
+    border: none;
+    outline: none;
+    background: none;
+    padding: 5px 10px;
+    display: flex;
+    gap: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* .user-dash-main-content{
+    overflow: auto;
+} */
+
+
+
+.user-dashboard .hello-user {
+    margin: 1rem;
+}
+
+.user-dashboard .hello-user h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: orangered;
+
+}
+
+.hello-user p {
+    color: rgb(96, 95, 95)
+}
+
+.user-quick-links {
+    margin: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 30px;
+}
+
+.quick-link {
+    padding: 5px 25px;
+    outline: none;
+    border: none;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 16px;
+    color: orangered;
+    letter-spacing: .5px;
+    cursor: pointer;
+}
+
+.users-room-details {
+    margin: 2rem 1rem;
+}
+
+.users-room-details h3 {
+    margin-bottom: 1rem;
+    color: orangered;
+    /* font-style: italic; */
+    font-weight: 400;
+}
+
+.users-pg-room-details {
+    display: flex;
+    gap: 20px;
+}
+
+.users-pg-room-details .pg-image {
+    width: 30%;
+    height: 150px;
+}
+
+.pg-image img {
+    width: 100%;
+    height: 100%;
+}
+
+.my-bookings {
+    margin: 1rem;
+}
+
+.my-bookings h3 {
+    color: orangered;
+}
+
+.my-bookings-table {
+    margin: 1rem 0rem;
+    width: 70%;
+    padding: 0px;
+    font-size: 14px;
+
+}
+
+.my-bookings-table thead td,
+.my-payments-table thead td {
+    background-color: rgb(244, 228, 222);
+}
+
+.my-bookings-table th,
+.my-bookings-table tr,
+.my-bookings-table td {
+    padding: 0px;
+    text-align: center;
+    box-shadow: rgba(179, 178, 177, 0.1) 0px 1px 2px;
+    padding: 5px 0px;
+    white-space: nowrap;
+    /* border-collapse: collapse; */
+    padding-right: 2rem;
+    border: none;
+    outline: none;
+}
+
+.my-payments {
+    margin: 2rem 1rem;
+}
+
+.my-payments h3 {
+    color: orangered;
+}
+
+.my-payments-table {
+    margin: 1rem 0rem;
+    padding: 0px;
+    font-size: 14px;
+    width: 70%;
+}
+
+.my-payments-wrapper,
+.my-bookings-wrapper {
+    width: 100%;
+    overflow: auto;
+}
+
+.my-payments-table th,
+.my-payments-table tr,
+.my-payments-table td {
+    padding: 5px 0px;
+    text-align: left;
+    box-shadow: rgba(179, 178, 177, 0.1) 0px 1px 2px;
+    white-space: nowrap;
+    padding-right: 2rem;
+    text-align: center;
+}
+
+/* USER PROFILE CSS  */
+.user-profile-header,
+.user-setting-header {
+    margin: 1rem;
+}
+
+.user-profile-header h2,
+.user-setting-header h2 {
+    color: orangered;
+}
+
+.user-profile-header p,
+.user-setting-header p {
+    color: gray;
+    font-size: 14px;
+}
+
+.profile-card {
+    display: flex;
+    gap: 4rem;
+    width: 80%;
+    align-items: center;
+    margin: 2rem;
+    /* background-color: green; */
+}
+
+
+.user-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background-color: rgba(241, 173, 148, 0.836);
+    color: orangered;
+    letter-spacing: 1px;
+    font-size: 36px;
+    border-radius: 50%;
+}
+
+.user-profile-details h2 {
+    color: orangered;
+    letter-spacing: 1px;
+}
+
+.user-profile-details p {
+    font-size: 15px;
+    letter-spacing: .5px;
+}
+
+.p-quick-links {
+    margin: 2rem 1rem;
+}
+
+.p-quick-links .quick-link {
+    margin-top: 10px;
+}
+
+.account-setting {
+    width: 95%;
+    margin: 2rem 1rem;
+}
+
+.edit-account-details {
+    background-color: rgba(252, 252, 252, 0.466);
+    padding: 2rem;
+}
+
+.account-setting-form {
+    margin: 20px 0px;
+    width: 50%;
+}
+
+.account-setting-input {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 10px auto;
+}
+
+.account-setting-input input {
+    border: none;
+    outline: none;
+    /* padding: 8px 0px; */
+    background-color: rgba(247, 213, 195, 0.311);
+    /* background-color: rgba(240, 240, 240, 0.534); */
+    padding: 7px 10px;
+    font-size: 15px;
+    width: 98%;
+
+}
+
+.user-settings {
+    width: 100vw;
+}
+
+.edit-btn {
+    background-color: rgb(233, 231, 231);
+    padding: 5px 15px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+
+.account-setting-form.edit-mode input {
+    background-color: #ffffff;
+    border: 1.5px solid #7bb4d9;
+    color: #2c3e50;
+    cursor: text;
+    text-indent: 10px;
+    width: 98%;
+}
+
+/* Edit mode input focus effect */
+.account-setting-form.edit-mode input:focus {
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.15);
+    outline: none;
+}
+
+.cancel-and-save {
+    display: flex;
+    gap: 20px;
+}
+
+.save-btn,
+.cancel-btn {
+    padding: 5px 15px;
+    background-color: rgb(36, 140, 231);
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    color: white;
+}
+
+.cancel-btn {
+    background-color: red;
+    color: white;
+}
+
+.brand-and-menu .hamburger {
+    /* background-color: red; */
+    /* padding:2px 5px; */
+    width: 35px;
+
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.user-quick-links a {
+    text-decoration: none;
+}
+
+/* /-------------------End of user Dashboard-------------------- */
+
+@media only screen and (max-width:1250px) {
+    .dashboard-menu {
+        width: 24%;
+    }
+
+    .dashboard-container-content {
+        width: 76%;
+    }
+
+    .my-payments-table,
+    .my-bookings-table {
+        width: 95%;
+    }
+
+    .admin-pg-functionality {
+        gap: 10px;
+        padding: 20px;
+    }
+
+    .admin-pg-functionality .f-button {
+        padding: 7px 10px;
+    }
+
+    .my-pg-heading,
+    .my-pg-information {
+        width: 95%;
+    }
+
+
+}
+
+@media only screen and (max-width:1150px) {
+    .dashboard-sidebar {
+        position: absolute;
+        left: -110%;
+        z-index: 100;
+        transition: all 0.3s ease;
+        width: 40%;
+        /* or whatever width you prefer */
+        height: calc(99vh - 70px);
+        /* below navbar */
+    }
+
+    .dashboard-sidebar.show-sidebar {
+        left: 0;
+    }
+
+    .brand-and-menu {
+        font-size: 26px;
+        cursor: pointer;
+    }
+
+    .user-navbar {
+        padding: 10px;
+    }
+
+    .user-dash-main-content {
+        width: 100%;
+    }
+
+}
+
+@media only screen and (max-width:1050px) {
+    .dashboard-menu {
+        width: 30%;
+        position: absolute;
+        left: -105%;
+        background-color: white;
+        /* optional, add a background */
+        transition: 0.2s ease-in-out;
+        /* <- Smooth animation */
+        /* z-index: 1; optional, ensures it appears above other elements */
+    }
+
+    .dashboard-navbar {
+        padding: 0px 10px;
+    }
+
+    .show-dashboard-menu {
+        left: 0px;
+    }
+
+    .dashboard-brand .hamburger {
+        display: block;
+    }
+
+    .dashboard-container-content {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:850px) {
+
+    .admin-pg-functionality {
+        flex-wrap: wrap;
+    }
+
+    .dashboard-menu {
+        width: 35%;
+    }
+
+    .latest-booking-table {
+        width: 90%;
+        margin: auto;
+    }
+
+    .dashbaord-statistics-card h2 {
+        text-transform: uppercase;
+        font-size: 12px;
+    }
+
+    .dashbaord-statistics-card p {
+        font-size: 28px;
+    }
+
+    .my-payments-table,
+    .my-bookings-table {
+        width: 98%;
+    }
+
+    .account-setting-form {
+        width: 80%;
+    }
+
+    .edit-account-details {
+        padding: 1rem 0rem;
+    }
+
+
+
+}
+
+@media only screen and (max-width:650px) {
+
+    /* pg owner dashboard  */
+    .dashbaord-statistics-cards {
+        gap: 10px;
+    }
+
+    .dashbaord-statistics-card {
+        border-radius: 0px;
+    }
+
+    .dashboard-menu {
+        width: 50%;
+    }
+
+    .my-pg-information {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .my-pg-information p {
+        padding: 2px 8px;
+    }
+
+    .user-quick-links .quick-link {
+        font-size: 15px;
+        gap: 2px;
+        padding: 2px 10px;
+        letter-spacing: 0px;
+    }
+
+    .user-quick-links {
+        gap: 10px;
+    }
+
+
+    .dashboard-sidebar {
+        width: 50%;
+    }
+
+    .dashboard-user-name {
+        display: none;
+    }
+
+    .users-pg-room-details {
+        flex-direction: column;
+    }
+
+    .users-room-details .pg-image {
+        width: 90%;
+        margin: auto;
+    }
+
+    .users-room-details .pg-details {
+        width: 90%;
+        margin: auto;
+        font-size: 14px;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .account-setting-form {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:450px) {
+
+    .dashboard-menu {
+        width: 100%;
+    }
+
+    .my-pg-information {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+
+    .admin-pg-functionality .f-button {
+        font-size: 14px;
+        padding: 5px 10px;
+        gap: 4px;
+        text-transform: capitalize;
+
+    }
+
+    .brand-and-menu .hamburger {
+        width: fit-content
+    }
+
+    .user-navbar {
+        height: 60px;
+    }
+
+    .dashboard-sidebar {
+        width: 100%;
+    }
+
+    .user-dash-brand {
+        font-size: 20px;
+    }
+
+    .user-navbar .hamburger {
+        font-size: 26px;
+    }
+
+    .dashboard-user-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hello-user {
+        font-size: 14px;
+    }
+
+    .user-dashboard .bell-icon {
+        font-size: 24px;
+    }
+
+    .user-notification-count {
+        width: 18px;
+        height: 18px;
+        left: 10px;
+
+    }
+}
+
+@media only screen and (max-width:400px) {
+    .user-quick-links .quick-link {
+        font-size: 13px;
+    }
+
+    .admin-pg-functionality .f-button {
+        font-size: 12px;
+    }
+
+    .dashboard-stats-cards {
+        gap: 10px;
+    }
+
+    .dashbaord-statistics-card h2 {
+        font-size: 11px;
+    }
+}
+
+@media only screen and (max-width:350px) {
+    .user-quick-links .quick-link {
+        font-size: 11px;
+    }
+
+    .admin-pg-functionality {
+        gap: 5px;
+    }
+
+    .admin-pg-functionality .f-button {
+        font-size: 11px;
+    }
+}
+
+
+/* Webkit-based browsers (Chrome, Edge, Safari) */
+.dashboard-container-content::-webkit-scrollbar {
+    width: 6px;
+    /* Thin scrollbar */
+}
+
+.dashboard-container-content::-webkit-scrollbar-thumb {
+    background-color: #999;
+    /* Scrollbar color */
+    border-radius: 3px;
+}
+
+.dashboard-container-content::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* for hiding scrollbar for payment and booking talbe of user dashboard  */
+.my-payments-wrapper,
+.my-bookings-wrapper {
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+.my-payments-wrapper::-webkit-scrollbar,
+.my-bookings-wrapper::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari */
+}
+
+.latest-booking-table::-webkit-scrollbar {
+    display: none;
+}
